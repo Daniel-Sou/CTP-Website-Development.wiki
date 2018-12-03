@@ -1,2 +1,2 @@
-* Sidebar 1
-* Sidebar 2
+* Information
+* Procedure
