@@ -22,7 +22,7 @@ HTML Table Generator
 https://www.tablesgenerator.com/html_tables
 
 
-### The table background color
+## The table header background color
 
 Study - background-color:#66cccc
 
